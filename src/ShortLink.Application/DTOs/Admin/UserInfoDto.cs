@@ -1,0 +1,10 @@
+namespace ShortLink.Application.DTOs.Admin;
+
+public class UserInfoDto
+{
+    public Guid UserId { get; set; }
+    public string UserName { get; set; }
+    public string Email { get; set; }
+    public int NumberOfUrls { get; set; }
+    public string Role { get; set; }
+}

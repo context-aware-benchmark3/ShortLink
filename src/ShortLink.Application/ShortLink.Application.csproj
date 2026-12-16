@@ -1,0 +1,51 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\ShortLink.Domain\ShortLink.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\" />
+    <Folder Include="Common\Behaviors\" />
+    <Folder Include="Dependencies\" />
+    <Folder Include="DTOs\" />
+    <Folder Include="DTOs\Account\" />
+    <Folder Include="DTOs\Admin\" />
+    <Folder Include="DTOs\IpResponse\" />
+    <Folder Include="Features\Account\Login\" />
+    <Folder Include="Features\Admin\" />
+    <Folder Include="Features\Admin\Commands\" />
+    <Folder Include="Features\Admin\Interfaces\" />
+    <Folder Include="Features\Admin\Queries\" />
+    <Folder Include="Features\Admin\Queries\GetAllUsers\" />
+    <Folder Include="Features\ClickEvent\Commands\" />
+    <Folder Include="Features\ClickEvent\Commands\RecordClickEvent\" />
+    <Folder Include="Features\ClickEvent\Queries\" />
+    <Folder Include="Features\ClickEvent\Queries\GetByUrlId\" />
+    <Folder Include="Features\ClickEvent\Queries\GetCountryStats\" />
+    <Folder Include="Features\ClickEvent\Queries\GetDailyClicks\" />
+    <Folder Include="Features\ClickEvent\Queries\GetDeviceStats\" />
+    <Folder Include="Features\ClickEvent\Queries\GetTopReferrers\" />
+    <Folder Include="Features\ShortUrl\Commands\CreateShortUrl\GenerateCode\" />
+    <Folder Include="Features\ShortUrl\Commands\DeleteUrl\" />
+    <Folder Include="Features\ShortUrl\Commands\RefreshLink\" />
+    <Folder Include="Features\ShortUrl\Commands\UpdateShortUrl\" />
+    <Folder Include="Features\ShortUrl\Queries\GetById\" />
+    <Folder Include="Features\ShortUrl\Queries\GetByShortCode\" />
+    <Folder Include="Features\ShortUrl\Queries\GetInactiveLinks\" />
+    <Folder Include="Services\" />
+    <Folder Include="Services\Auth\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="MediatR" Version="13.1.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
